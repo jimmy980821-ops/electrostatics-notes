@@ -6,4 +6,6 @@
 
 直接開啟 index.html 即可離線使用。頁尾附完整 PDF。收藏、進度和測驗紀錄只存在目前使用的瀏覽器，不會跨裝置同步。
 
-[講義題庫](https://jimmy980821-ops.github.io/electrostatics-notes/#workbook) 收錄 1-1 與 1-2 共 74 道題意整理及推導，可依講義頁碼、題號或關鍵字查找。
+[講義題庫](https://jimmy980821-ops.github.io/electrostatics-notes/#workbook) 收錄 1-1～1-3 共 92 道題意整理及推導，可依講義頁碼、題號或關鍵字查找。
+
+[四種公式互換圖](https://jimmy980821-ops.github.io/electrostatics-notes/#four) 可改變來源電荷、試驗電荷和距離，對照電力、電場、電位能及電位。
